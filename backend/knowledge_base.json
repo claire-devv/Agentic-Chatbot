@@ -1,0 +1,22 @@
+[
+  {
+    "question": "hello",
+    "answer": "Hello! I'm your AI assistant. How can I help you today?"
+  },
+  {
+    "question": "what is artificial intelligence",
+    "answer": "Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think and learn."
+  },
+  {
+    "question": "what is machine learning",
+    "answer": "Machine learning is a subset of AI that focuses on teaching computers to learn patterns from data and make predictions or decisions."
+  },
+  {
+    "question": "who created python",
+    "answer": "Python was created by Guido van Rossum and first released in 1991."
+  },
+  {
+    "question": "how to deploy a model",
+    "answer": "Deploying a model typically involves wrapping it in an API using a framework like FastAPI or Flask, then hosting it on a server or cloud service."
+  }
+]

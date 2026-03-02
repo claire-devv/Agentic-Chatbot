@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+streamlit
+requests
+transformers
+sentencepiece
+torch
+pydantic

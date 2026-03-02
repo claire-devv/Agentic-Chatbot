@@ -1,0 +1,14 @@
+{
+  "models": {
+    "gpt2": {
+      "generator_model": "gpt2",
+      "max_new_tokens": 60,
+      "temperature": 0.7
+    }
+  },
+  "summarizer": {
+    "model": "facebook/bart-large-cnn",
+    "max_length": 120,
+    "min_length": 40
+  }
+}
